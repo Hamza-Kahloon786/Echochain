@@ -8,6 +8,11 @@ from contextlib import asynccontextmanager
 from app.database import connect_db, close_db
 from app.routes import suppliers, warehouses, transport, emissions, forecasting, recommendations, dashboard, auth, live_data, pdf_upload, maps, payments, excel_upload, admin
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
